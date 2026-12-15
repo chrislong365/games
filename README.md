@@ -15,6 +15,7 @@ This repo is public, but it only holds **built** games. Each game's source stays
 | Path | Source repo (private) |
 | --- | --- |
 | `/human-factor/` | `chrislong365/the-human-factor` |
+| `/show-and-tell/` | `chrislong365/show-and-tell` |
 
 ## Adding a game
 
