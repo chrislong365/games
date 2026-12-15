@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14072a">
+  <title>Show and Tell</title>
+  <script type="module" crossorigin src="./assets/index-CHx3KXkm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BJ0OHnqJ.css">
+</head>
+<body>
+  <header>
+    <div class="identity"><div class="mark" aria-hidden="true">▧</div><div><h1>Show and Tell</h1><small id="role">Opening the room…</small></div></div>
+    <nav aria-label="Room controls" id="room-controls" hidden>
+      <button type="button" id="invite" class="primary">Copy invite link</button>
+      <button type="button" id="present">Present board</button>
+      <button type="button" id="toggle-room">Close submissions</button>
+      <span id="share-result" role="status"></span>
+    </nav>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="board-heading">
+      <div class="board-head">
+        <div><h2 id="board-heading">Live board</h2><p id="room-message" class="muted" role="status"></p></div>
+        <span class="status" id="count"></span>
+      </div>
+      <div class="stage" id="stage" tabindex="0" aria-label="Board. Use arrow keys to pan, or plus and minus to zoom.">
+        <div class="world" id="world"></div>
+        <div class="empty" id="empty" hidden><strong>Waiting for the first card</strong><p class="muted">Approved photos and captions appear here.</p></div>
+      </div>
+      <div class="board-foot">
+        <span class="muted">Drag a card to move it, or drag the board to pan.</span>
+        <div class="zoom-controls" aria-label="Board controls">
+          <button class="secondary" id="latest" type="button">Latest</button>
+          <button class="secondary" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+          <output class="zoom-level" id="zoom-level">100%</output>
+          <button class="secondary" id="zoom-in" type="button" aria-label="Zoom in">+</button>
+          <button class="secondary" id="fit" type="button">Fit all</button>
+        </div>
+      </div>
+      <details class="history" id="history" hidden><summary>All cards</summary><div id="history-list"></div></details>
+    </section>
+    <section class="panel compose" id="composer" aria-labelledby="compose-heading" hidden>
+      <h2 id="compose-heading">Share an item</h2>
+      <p class="muted">Bring a food, object, or tradition that means something to you.</p>
+      <form id="form">
+        <div class="field"><label for="name">Your name</label><input id="name" required maxlength="48" autocomplete="name"></div>
+        <div class="field"><label for="region">City or region</label><input id="region" required maxlength="64"></div>
+        <div class="field"><label for="entry">Item or tradition</label><input id="entry" placeholder="e.g. Bibingka" required maxlength="80"></div>
+        <div class="field"><label for="story">What makes it special?</label><textarea id="story" maxlength="280" placeholder="Add a short caption"></textarea></div>
+        <div>
+          <label for="query">Find a photo</label>
+          <div class="photo-row">
+            <input id="query" type="search" maxlength="100" placeholder="Use your item name or search another term">
+            <button class="secondary" id="search" type="button">Search</button>
+          </div>
+          <div class="choices" id="choices" aria-label="Photo choices"></div>
+          <small id="photo-note" class="photo-note" role="status"></small>
+          <div class="photo-row">
+            <label class="upload">Upload a photo<input type="file" id="upload" accept="image/jpeg,image/png,image/webp"></label>
+            <a class="link" href="https://www.google.com/imghp" id="google" target="_blank" rel="noopener noreferrer">Google Images</a>
+            <button class="link" id="clear-photo" type="button" hidden>Clear photo</button>
+          </div>
+        </div>
+        <button class="confirm" id="publish">Post without a photo</button>
+        <small id="notice" role="status"></small>
+      </form>
+    </section>
+  </main>
+  <dialog id="detail" aria-label="Card details"></dialog>
+</body>
+</html>
